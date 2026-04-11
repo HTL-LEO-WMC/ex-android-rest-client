@@ -13,35 +13,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.htl.leo.restclient.ui.theme.RestClientTheme
 
+// TODO: In onCreate, inside setContent { RestClientTheme { ... } }:
+//       - Create a JokeRepository
+//       - Obtain a JokeViewModel via viewModel<JokeViewModel>(factory = JokeViewModelFactory(repo))
+//       - Wrap RandomJoke(jokeViewModel) in a Scaffold + Column
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
-            RestClientTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
-            }
+            // TODO
         }
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    RestClientTheme {
-        Greeting("Android")
     }
 }
