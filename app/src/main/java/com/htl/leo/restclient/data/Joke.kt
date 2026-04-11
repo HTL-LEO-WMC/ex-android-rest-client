@@ -1,4 +1,10 @@
 package com.htl.leo.restclient.data
 
-// TODO: Create a data class Joke with fields: type, setup, punchline, id
-// TODO: Annotate each field with @JsonProperty so Jackson can map the JSON keys
+import com.fasterxml.jackson.annotation.JsonProperty
+
+data class Joke(
+    @JsonProperty("type") val type: String,
+    @JsonProperty("setup") val setup: String,
+    @JsonProperty("punchline") val punchline: String,
+    @JsonProperty("id") val id: Number
+)

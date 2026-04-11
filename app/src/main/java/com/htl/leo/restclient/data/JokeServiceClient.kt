@@ -1,4 +1,9 @@
 package com.htl.leo.restclient.data
 
-// TODO: Define an interface JokeServiceClient with a single suspend function
-//       getRandomJoke() that performs a GET on "random_joke" and returns a Response<Joke>
+import retrofit2.Response
+import retrofit2.http.GET
+
+interface JokeServiceClient {
+    @GET("random_joke")
+    suspend fun getRandomJoke(): Response<Joke>
+}
